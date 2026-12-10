@@ -82,7 +82,8 @@ HyperFrames owns media playback. Use deterministic animation and local assets.
 
 ## Verification and approvals
 
-Run `node scripts/preflight.mjs <project>` and HyperFrames lint. For anchored
+Run `node scripts/preflight.mjs <project>` HyperFrames lint, and
+`npx hyperframes validate` (zero console errors) before every render. For anchored
 sub-compositions, run `node scripts/validate-beat-sync.mjs <project>`; each beat
 needs data-anchor with an exact transcript phrase. Enter between 0.2 seconds after
 and 1.8 seconds before that word. Inline timelines require manual timing review.
